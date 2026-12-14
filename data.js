@@ -1,6 +1,6 @@
 window.dashboardData = {
   "meta": {
-    "lastUpdated": "2026-11-23",
+    "lastUpdated": "2026-12-13",
     "properties": [
       "14 Lakewood Dr",
       "38 Lakewood Dr",
@@ -39,6 +39,7 @@ window.dashboardData = {
       "amount": 500,
       "notes": "inital deposit",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -52,6 +53,7 @@ window.dashboardData = {
       "amount": 500,
       "notes": "inital deposit",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -65,6 +67,7 @@ window.dashboardData = {
       "amount": 500,
       "notes": "inital deposit",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -78,6 +81,7 @@ window.dashboardData = {
       "amount": 520,
       "notes": "LLC formation",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -91,6 +95,7 @@ window.dashboardData = {
       "amount": 15000,
       "notes": "Closing cost, Part of $35,000 bank withdrawal on 2025-09-27; split by property/category",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -104,6 +109,7 @@ window.dashboardData = {
       "amount": 18000,
       "notes": "Closing cost, Part of $35,000 bank withdrawal on 2025-09-27; split by property/category",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -117,6 +123,7 @@ window.dashboardData = {
       "amount": 1500,
       "notes": "Closing cost, Part of $35,000 bank withdrawal on 2025-09-27; split by property/category",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -130,6 +137,7 @@ window.dashboardData = {
       "amount": 500,
       "notes": "Attorney Fees for Purchase, Part of $35,000 bank withdrawal on 2025-09-27; split by property/category",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -143,6 +151,7 @@ window.dashboardData = {
       "amount": 915,
       "notes": "Dumbster",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -156,6 +165,7 @@ window.dashboardData = {
       "amount": 44.57,
       "notes": "lock+ folding lock-back lnife",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -169,6 +179,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -182,6 +193,7 @@ window.dashboardData = {
       "amount": 100,
       "notes": "1L*5H=5",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -195,6 +207,7 @@ window.dashboardData = {
       "amount": 3057.26,
       "notes": "12 windows",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -208,6 +221,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -221,6 +235,7 @@ window.dashboardData = {
       "amount": 282,
       "notes": "Dumbster",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -234,6 +249,7 @@ window.dashboardData = {
       "amount": 531.68,
       "notes": "HomeDepot -paint",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -247,6 +263,7 @@ window.dashboardData = {
       "amount": 7.97,
       "notes": "Dollar general - carpet arm& harmour",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -260,6 +277,7 @@ window.dashboardData = {
       "amount": 734.38,
       "notes": "2 doors -Home outlet",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -273,6 +291,7 @@ window.dashboardData = {
       "amount": 900,
       "notes": "exterior paint",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -286,6 +305,7 @@ window.dashboardData = {
       "amount": 800,
       "notes": "5L*8H=40",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -299,6 +319,7 @@ window.dashboardData = {
       "amount": 399.26,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -312,6 +333,7 @@ window.dashboardData = {
       "amount": 174.08,
       "notes": "Homedepot =(5.92)",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -325,6 +347,7 @@ window.dashboardData = {
       "amount": 2.25,
       "notes": "fuel",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -338,6 +361,7 @@ window.dashboardData = {
       "amount": 8.6,
       "notes": "coke",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -351,6 +375,7 @@ window.dashboardData = {
       "amount": -7.97,
       "notes": "coke- refund E017",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -364,6 +389,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=20",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -377,6 +403,7 @@ window.dashboardData = {
       "amount": 2500,
       "notes": "Electric- advance- Evgeny Plekhavov",
       "reviewed": "",
+      "receiptMissing": true,
       "paid": ""
     },
     {
@@ -390,6 +417,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -403,6 +431,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -416,6 +445,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -429,6 +459,7 @@ window.dashboardData = {
       "amount": 21.11,
       "notes": "HomeDepot -tools = (4.81= (5.92-1.11))",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -442,6 +473,7 @@ window.dashboardData = {
       "amount": 583.11,
       "notes": "HomeDepot - walls ceiling",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -455,6 +487,7 @@ window.dashboardData = {
       "amount": 4200,
       "notes": "Roof material + install",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -468,6 +501,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -481,6 +515,7 @@ window.dashboardData = {
       "amount": 915,
       "notes": "Dumbster",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -494,6 +529,7 @@ window.dashboardData = {
       "amount": 800,
       "notes": "5L*8H=40",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -507,6 +543,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -520,6 +557,7 @@ window.dashboardData = {
       "amount": 283.01,
       "notes": "Homedepot-drywall",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -533,6 +571,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "2L*8H+2L*4H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -546,6 +585,7 @@ window.dashboardData = {
       "amount": 71.95,
       "notes": "Homedepot - PVC",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -559,6 +599,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "2L*8H+2L*4H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -571,7 +612,8 @@ window.dashboardData = {
       "paidBy": "LLC Bank Account",
       "amount": 900,
       "notes": "plumbing+pressure test",
-      "reviewed": "Forest",
+      "reviewed": "",
+      "receiptMissing": true,
       "paid": ""
     },
     {
@@ -585,6 +627,7 @@ window.dashboardData = {
       "amount": 240,
       "notes": "1L*8H+2L*2H=12",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -598,6 +641,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "2L*4H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -611,6 +655,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -624,6 +669,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -637,6 +683,7 @@ window.dashboardData = {
       "amount": 4200,
       "notes": "Roof material + install",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -650,6 +697,7 @@ window.dashboardData = {
       "amount": 915,
       "notes": "Dumbster",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -663,6 +711,7 @@ window.dashboardData = {
       "amount": 360,
       "notes": "3L*6H=18",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -676,6 +725,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -689,6 +739,7 @@ window.dashboardData = {
       "amount": 686.68,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -702,6 +753,7 @@ window.dashboardData = {
       "amount": 202.57,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -715,6 +767,7 @@ window.dashboardData = {
       "amount": 128,
       "notes": "Dumbster",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -728,6 +781,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -741,6 +795,7 @@ window.dashboardData = {
       "amount": 763.98,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -754,6 +809,7 @@ window.dashboardData = {
       "amount": 279.41,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -767,6 +823,7 @@ window.dashboardData = {
       "amount": 360,
       "notes": "3L*6H=18",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -780,6 +837,7 @@ window.dashboardData = {
       "amount": 1312.99,
       "notes": "Oct-dec2025",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -793,6 +851,7 @@ window.dashboardData = {
       "amount": 1312.99,
       "notes": "Oct-dec2025",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -806,6 +865,7 @@ window.dashboardData = {
       "amount": 1312.99,
       "notes": "Oct-dec2025",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -819,6 +879,7 @@ window.dashboardData = {
       "amount": 240,
       "notes": "2L*6H=12",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -832,6 +893,7 @@ window.dashboardData = {
       "amount": 743.62,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -845,6 +907,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -858,6 +921,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -871,6 +935,7 @@ window.dashboardData = {
       "amount": 752.31,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -884,6 +949,7 @@ window.dashboardData = {
       "amount": 126.44,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -897,6 +963,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -910,6 +977,7 @@ window.dashboardData = {
       "amount": 120,
       "notes": "2L*3H=6",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -923,6 +991,7 @@ window.dashboardData = {
       "amount": 10.08,
       "notes": "coke",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -936,6 +1005,7 @@ window.dashboardData = {
       "amount": 800,
       "notes": "5L*8H=40",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -949,6 +1019,7 @@ window.dashboardData = {
       "amount": 274.5,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -962,6 +1033,7 @@ window.dashboardData = {
       "amount": 44.42,
       "notes": "Tractor Supply",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -975,6 +1047,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -988,6 +1061,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1001,6 +1075,7 @@ window.dashboardData = {
       "amount": 20,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1014,6 +1089,7 @@ window.dashboardData = {
       "amount": 20,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1027,6 +1103,7 @@ window.dashboardData = {
       "amount": 20,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1040,6 +1117,7 @@ window.dashboardData = {
       "amount": 83.52,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1053,6 +1131,7 @@ window.dashboardData = {
       "amount": 66.65,
       "notes": "Homedepot- partial",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1066,6 +1145,7 @@ window.dashboardData = {
       "amount": 4685.02,
       "notes": "Homedepot-7ash&38Lake floor",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1079,6 +1159,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1092,6 +1173,7 @@ window.dashboardData = {
       "amount": 33.21,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1105,6 +1187,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1118,6 +1201,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1131,6 +1215,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1144,6 +1229,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1157,6 +1243,7 @@ window.dashboardData = {
       "amount": 63.73,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1170,6 +1257,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1183,6 +1271,7 @@ window.dashboardData = {
       "amount": 31.09,
       "notes": "Propane",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1196,6 +1285,7 @@ window.dashboardData = {
       "amount": 150.82,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1209,6 +1299,7 @@ window.dashboardData = {
       "amount": 2056.85,
       "notes": "Homedepot -includes 38 lakewood",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1222,6 +1313,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1234,7 +1326,8 @@ window.dashboardData = {
       "paidBy": "BG Contracting",
       "amount": 420,
       "notes": "3L*7H=21",
-      "reviewed": "confirm whatsapp 1/12 invoices",
+      "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1248,6 +1341,7 @@ window.dashboardData = {
       "amount": 51.52,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1261,6 +1355,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1274,6 +1369,7 @@ window.dashboardData = {
       "amount": 203.88,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1287,6 +1383,7 @@ window.dashboardData = {
       "amount": 163.5,
       "notes": "lenox transfer station-trashdump",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1300,6 +1397,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1313,6 +1411,7 @@ window.dashboardData = {
       "amount": 240,
       "notes": "2L*3H=6",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1326,6 +1425,7 @@ window.dashboardData = {
       "amount": 240,
       "notes": "2L*3H=6",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1339,6 +1439,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1352,6 +1453,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1365,6 +1467,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1378,6 +1481,7 @@ window.dashboardData = {
       "amount": 132.49,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1391,6 +1495,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1404,6 +1509,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1417,6 +1523,7 @@ window.dashboardData = {
       "amount": 89.12,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1430,6 +1537,7 @@ window.dashboardData = {
       "amount": 42.62,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1443,6 +1551,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1456,6 +1565,7 @@ window.dashboardData = {
       "amount": 92.41,
       "notes": "CO2-carrhardware",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1469,6 +1579,7 @@ window.dashboardData = {
       "amount": 124.65,
       "notes": "Homedepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1482,6 +1593,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1495,6 +1607,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1508,6 +1621,7 @@ window.dashboardData = {
       "amount": 66.73,
       "notes": "transformer",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1521,6 +1635,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1534,6 +1649,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1547,6 +1663,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1560,6 +1677,7 @@ window.dashboardData = {
       "amount": 438.56,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1573,6 +1691,7 @@ window.dashboardData = {
       "amount": 82.56,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1586,6 +1705,7 @@ window.dashboardData = {
       "amount": 5.23,
       "notes": "tax-1099",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1599,6 +1719,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1612,6 +1733,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1625,6 +1747,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1638,6 +1761,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1651,6 +1775,7 @@ window.dashboardData = {
       "amount": 10,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1664,6 +1789,7 @@ window.dashboardData = {
       "amount": 20.29,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1677,6 +1803,7 @@ window.dashboardData = {
       "amount": 10,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1690,6 +1817,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1703,6 +1831,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1716,6 +1845,7 @@ window.dashboardData = {
       "amount": 4722.3,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1729,6 +1859,7 @@ window.dashboardData = {
       "amount": 328.77,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1742,6 +1873,7 @@ window.dashboardData = {
       "amount": 619.04,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1755,6 +1887,7 @@ window.dashboardData = {
       "amount": 800,
       "notes": "5L*8=40",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1768,6 +1901,7 @@ window.dashboardData = {
       "amount": 166.18,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1781,6 +1915,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1794,6 +1929,7 @@ window.dashboardData = {
       "amount": 45.41,
       "notes": "Amazon-doorknobs",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1807,6 +1943,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1820,6 +1957,7 @@ window.dashboardData = {
       "amount": 56.58,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1833,6 +1971,7 @@ window.dashboardData = {
       "amount": 513.64,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1846,6 +1985,7 @@ window.dashboardData = {
       "amount": 369.16,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1859,6 +1999,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1872,6 +2013,7 @@ window.dashboardData = {
       "amount": 446.71,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1885,6 +2027,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1898,6 +2041,7 @@ window.dashboardData = {
       "amount": 45.47,
       "notes": "Tractor Supply",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1911,6 +2055,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1924,6 +2069,7 @@ window.dashboardData = {
       "amount": 253.25,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1937,6 +2083,7 @@ window.dashboardData = {
       "amount": 1045.49,
       "notes": "Dettinger lumber company",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1950,6 +2097,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1963,6 +2111,7 @@ window.dashboardData = {
       "amount": 1866.81,
       "notes": "Appliances -7Ash ln",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1976,6 +2125,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -1989,6 +2139,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8-32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2002,6 +2153,7 @@ window.dashboardData = {
       "amount": 256.9,
       "notes": "Kobie-Plumbing",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2015,6 +2167,7 @@ window.dashboardData = {
       "amount": 164.6,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2028,6 +2181,7 @@ window.dashboardData = {
       "amount": 800,
       "notes": "5L*8=40",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2041,6 +2195,7 @@ window.dashboardData = {
       "amount": 738.44,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2054,6 +2209,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2067,6 +2223,7 @@ window.dashboardData = {
       "amount": 52.89,
       "notes": "Tractor Supply",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2080,6 +2237,7 @@ window.dashboardData = {
       "amount": 39.26,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2093,6 +2251,7 @@ window.dashboardData = {
       "amount": 201.1,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2106,6 +2265,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2119,6 +2279,7 @@ window.dashboardData = {
       "amount": 1068.37,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2132,6 +2293,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2145,6 +2307,7 @@ window.dashboardData = {
       "amount": 16.96,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2158,6 +2321,7 @@ window.dashboardData = {
       "amount": 115.81,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2171,6 +2335,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2184,6 +2349,7 @@ window.dashboardData = {
       "amount": 74.73,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2197,6 +2363,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2210,6 +2377,7 @@ window.dashboardData = {
       "amount": 461.99,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2223,6 +2391,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2236,6 +2405,7 @@ window.dashboardData = {
       "amount": 215.88,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2249,6 +2419,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2262,6 +2433,7 @@ window.dashboardData = {
       "amount": 79.5,
       "notes": "Amazon-faucet",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2275,6 +2447,7 @@ window.dashboardData = {
       "amount": 136.49,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2288,6 +2461,7 @@ window.dashboardData = {
       "amount": 124.06,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2301,6 +2475,7 @@ window.dashboardData = {
       "amount": 960,
       "notes": "6L*8=48",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2314,6 +2489,7 @@ window.dashboardData = {
       "amount": 27.6,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2327,6 +2503,7 @@ window.dashboardData = {
       "amount": 800,
       "notes": "5L*8H=40",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2340,6 +2517,7 @@ window.dashboardData = {
       "amount": 130.5,
       "notes": "Trash dump",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2353,6 +2531,7 @@ window.dashboardData = {
       "amount": 32.88,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2366,6 +2545,7 @@ window.dashboardData = {
       "amount": 63.55,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2379,6 +2559,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2392,6 +2573,7 @@ window.dashboardData = {
       "amount": 48.16,
       "notes": "Tractor Supply",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2405,6 +2587,7 @@ window.dashboardData = {
       "amount": 9.48,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2418,6 +2601,7 @@ window.dashboardData = {
       "amount": 15.99,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2431,6 +2615,7 @@ window.dashboardData = {
       "amount": 9.48,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2444,6 +2629,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2457,6 +2643,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2470,6 +2657,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2483,6 +2671,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2496,6 +2685,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2509,6 +2699,7 @@ window.dashboardData = {
       "amount": 36.4,
       "notes": "Building inspection",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2522,6 +2713,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2535,6 +2727,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2548,6 +2741,7 @@ window.dashboardData = {
       "amount": 221.95,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2561,6 +2755,7 @@ window.dashboardData = {
       "amount": 300,
       "notes": "2025 TAX- SHILPI",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2574,6 +2769,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2587,6 +2783,7 @@ window.dashboardData = {
       "amount": 292.72,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2599,7 +2796,8 @@ window.dashboardData = {
       "paidBy": "LLC Bank Account",
       "amount": 400,
       "notes": "PLUMBING FOREST",
-      "reviewed": "forest",
+      "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2613,6 +2811,7 @@ window.dashboardData = {
       "amount": 1000,
       "notes": "Boiller market place cash",
       "reviewed": "",
+      "receiptMissing": true,
       "paid": ""
     },
     {
@@ -2626,6 +2825,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2639,6 +2839,7 @@ window.dashboardData = {
       "amount": 44.07,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2652,6 +2853,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2665,6 +2867,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2678,6 +2881,7 @@ window.dashboardData = {
       "amount": 640,
       "notes": "4L*8H=32",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2691,6 +2895,7 @@ window.dashboardData = {
       "amount": 73.63,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2704,6 +2909,7 @@ window.dashboardData = {
       "amount": 117.14,
       "notes": "concrete",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2717,6 +2923,7 @@ window.dashboardData = {
       "amount": 121.4,
       "notes": "Amazon - porch lights",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2730,6 +2937,7 @@ window.dashboardData = {
       "amount": 36.06,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2743,6 +2951,7 @@ window.dashboardData = {
       "amount": 800,
       "notes": "5L*8H=40",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2756,6 +2965,7 @@ window.dashboardData = {
       "amount": 163.27,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2769,6 +2979,7 @@ window.dashboardData = {
       "amount": 2409.73,
       "notes": "Furnance ( Bobs+lakewood)",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2782,6 +2993,7 @@ window.dashboardData = {
       "amount": 600,
       "notes": "Kobie -plumbing",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2795,6 +3007,7 @@ window.dashboardData = {
       "amount": 7.5,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2808,6 +3021,7 @@ window.dashboardData = {
       "amount": 9.35,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2821,6 +3035,7 @@ window.dashboardData = {
       "amount": 7.5,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2834,6 +3049,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2847,6 +3063,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2860,6 +3077,7 @@ window.dashboardData = {
       "amount": 522.99,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2873,6 +3091,7 @@ window.dashboardData = {
       "amount": 480,
       "notes": "3L*8H=24",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2886,6 +3105,7 @@ window.dashboardData = {
       "amount": 2088.03,
       "notes": "HomeDepot-cabinets",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2899,6 +3119,7 @@ window.dashboardData = {
       "amount": 316.5,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2912,6 +3133,7 @@ window.dashboardData = {
       "amount": 359.13,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2925,6 +3147,7 @@ window.dashboardData = {
       "amount": 106.09,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2938,6 +3161,7 @@ window.dashboardData = {
       "amount": 126.35,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2951,6 +3175,7 @@ window.dashboardData = {
       "amount": 41.01,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2964,6 +3189,7 @@ window.dashboardData = {
       "amount": -1158,
       "notes": "refund for 1/9/26 homedepot-Pending",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2977,6 +3203,7 @@ window.dashboardData = {
       "amount": 500.16,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -2990,6 +3217,7 @@ window.dashboardData = {
       "amount": 906.11,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3003,6 +3231,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3016,6 +3245,7 @@ window.dashboardData = {
       "amount": 232.79,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3029,6 +3259,7 @@ window.dashboardData = {
       "amount": 90.89,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3042,6 +3273,7 @@ window.dashboardData = {
       "amount": 563.26,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3055,6 +3287,7 @@ window.dashboardData = {
       "amount": 9.29,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3068,6 +3301,7 @@ window.dashboardData = {
       "amount": 8.17,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3081,6 +3315,7 @@ window.dashboardData = {
       "amount": 3.75,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3094,6 +3329,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3107,6 +3343,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3120,6 +3357,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3133,6 +3371,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3146,6 +3385,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3159,6 +3399,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3172,6 +3413,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3185,6 +3427,7 @@ window.dashboardData = {
       "amount": 217.04,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3198,6 +3441,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3211,6 +3455,7 @@ window.dashboardData = {
       "amount": 314.17,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3224,6 +3469,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3237,6 +3483,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3250,6 +3497,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3263,6 +3511,7 @@ window.dashboardData = {
       "amount": 53.37,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3276,6 +3525,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3289,6 +3539,7 @@ window.dashboardData = {
       "amount": 10.98,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3302,6 +3553,7 @@ window.dashboardData = {
       "amount": 10,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3315,6 +3567,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3328,6 +3581,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3341,6 +3595,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3353,7 +3608,8 @@ window.dashboardData = {
       "paidBy": "LLC Bank Account",
       "amount": 523.35,
       "notes": "",
-      "reviewed": "forest",
+      "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3367,6 +3623,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3380,6 +3637,7 @@ window.dashboardData = {
       "amount": 1672.23,
       "notes": "Furnance",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3393,6 +3651,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3406,6 +3665,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3419,6 +3679,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3432,6 +3693,7 @@ window.dashboardData = {
       "amount": 9.87,
       "notes": "Amazon",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3445,6 +3707,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3458,6 +3721,7 @@ window.dashboardData = {
       "amount": 144.57,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3471,6 +3735,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3484,6 +3749,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3497,6 +3763,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3510,6 +3777,7 @@ window.dashboardData = {
       "amount": 200.72,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3523,6 +3791,7 @@ window.dashboardData = {
       "amount": 27.22,
       "notes": "Amazon- returned partial( 46.44-19.22)",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3536,6 +3805,7 @@ window.dashboardData = {
       "amount": 10,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3549,6 +3819,7 @@ window.dashboardData = {
       "amount": 10,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3562,6 +3833,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3575,6 +3847,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3588,6 +3861,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3601,6 +3875,7 @@ window.dashboardData = {
       "amount": 500,
       "notes": "paid forest for water heater permit",
       "reviewed": "",
+      "receiptMissing": true,
       "paid": ""
     },
     {
@@ -3614,6 +3889,7 @@ window.dashboardData = {
       "amount": 93.22,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3627,6 +3903,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3640,6 +3917,7 @@ window.dashboardData = {
       "amount": 30.8,
       "notes": "Amaxon-Heat Tape",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3653,6 +3931,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3666,6 +3945,7 @@ window.dashboardData = {
       "amount": 41.11,
       "notes": "Amazon-lock box",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3679,6 +3959,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3692,6 +3973,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3705,6 +3987,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3718,6 +4001,7 @@ window.dashboardData = {
       "amount": 77.18,
       "notes": "Amazon -bathroom",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3731,6 +4015,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3744,6 +4029,7 @@ window.dashboardData = {
       "amount": 55.24,
       "notes": "Amazon- Heat tape",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3757,6 +4043,7 @@ window.dashboardData = {
       "amount": 23.35,
       "notes": "Carr Hardware -light bulbs",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3770,6 +4057,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3783,6 +4071,7 @@ window.dashboardData = {
       "amount": 10.34,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3796,6 +4085,7 @@ window.dashboardData = {
       "amount": 10.97,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3809,6 +4099,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3822,6 +4113,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3835,6 +4127,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3848,6 +4141,7 @@ window.dashboardData = {
       "amount": 127.46,
       "notes": "HomeDepot-landscaping",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3861,6 +4155,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3874,6 +4169,7 @@ window.dashboardData = {
       "amount": 224.87,
       "notes": "HomeDepot - plumbing",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3887,6 +4183,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3900,6 +4197,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3913,6 +4211,7 @@ window.dashboardData = {
       "amount": 10,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3926,6 +4225,7 @@ window.dashboardData = {
       "amount": 10.99,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3939,6 +4239,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3952,6 +4253,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3965,6 +4267,7 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3978,6 +4281,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -3991,6 +4295,7 @@ window.dashboardData = {
       "amount": 325.75,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4004,6 +4309,7 @@ window.dashboardData = {
       "amount": 115.05,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4017,6 +4323,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4030,6 +4337,7 @@ window.dashboardData = {
       "amount": 20.91,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4043,6 +4351,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4056,6 +4365,7 @@ window.dashboardData = {
       "amount": 550.87,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4069,6 +4379,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4082,6 +4393,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4095,6 +4407,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4108,6 +4421,7 @@ window.dashboardData = {
       "amount": 320,
       "notes": "2L*8H=16",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4121,6 +4435,7 @@ window.dashboardData = {
       "amount": 520,
       "notes": "2026 Annual filing for LLC",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4134,6 +4449,7 @@ window.dashboardData = {
       "amount": 59.99,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4147,6 +4463,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4160,6 +4477,7 @@ window.dashboardData = {
       "amount": 73.39,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4173,6 +4491,7 @@ window.dashboardData = {
       "amount": 237.99,
       "notes": "Wayfair-Island",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4186,6 +4505,7 @@ window.dashboardData = {
       "amount": 789.44,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4199,6 +4519,7 @@ window.dashboardData = {
       "amount": 1027.2,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4212,6 +4533,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4225,6 +4547,7 @@ window.dashboardData = {
       "amount": 275.6,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4238,6 +4561,7 @@ window.dashboardData = {
       "amount": 160,
       "notes": "1L*8H=8",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
@@ -4251,6 +4575,7 @@ window.dashboardData = {
       "amount": 3000,
       "notes": "Electric- Connor",
       "reviewed": "",
+      "receiptMissing": true,
       "paid": ""
     },
     {
@@ -4264,6 +4589,7 @@ window.dashboardData = {
       "amount": 3000,
       "notes": "Electric- Connor",
       "reviewed": "",
+      "receiptMissing": true,
       "paid": ""
     },
     {
@@ -4277,10 +4603,39 @@ window.dashboardData = {
       "amount": 4000,
       "notes": "Electric- Connor",
       "reviewed": "",
+      "receiptMissing": true,
       "paid": ""
     },
     {
       "id": "F249",
+      "date": "2026-09-30",
+      "year": 2026,
+      "month": "2026-09",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 320,
+      "notes": "2L*8H=16",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F250",
+      "date": "2026-10-01",
+      "year": 2026,
+      "month": "2026-10",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 320,
+      "notes": "2L*8H=16",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F251",
       "date": "2026-10-01",
       "year": 2026,
       "month": "2026-10",
@@ -4290,10 +4645,11 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F250",
+      "id": "F252",
       "date": "2026-10-01",
       "year": 2026,
       "month": "2026-10",
@@ -4303,10 +4659,11 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F251",
+      "id": "F253",
       "date": "2026-10-01",
       "year": 2026,
       "month": "2026-10",
@@ -4316,10 +4673,11 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F252",
+      "id": "F254",
       "date": "2026-10-01",
       "year": 2026,
       "month": "2026-10",
@@ -4329,10 +4687,11 @@ window.dashboardData = {
       "amount": 11.72,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F253",
+      "id": "F255",
       "date": "2026-10-01",
       "year": 2026,
       "month": "2026-10",
@@ -4342,10 +4701,11 @@ window.dashboardData = {
       "amount": 10,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F254",
+      "id": "F256",
       "date": "2026-10-01",
       "year": 2026,
       "month": "2026-10",
@@ -4355,10 +4715,39 @@ window.dashboardData = {
       "amount": 72.21,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F255",
+      "id": "F257",
+      "date": "2026-10-03",
+      "year": 2026,
+      "month": "2026-10",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 160,
+      "notes": "1L*8H=8",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F258",
+      "date": "2026-10-26",
+      "year": 2026,
+      "month": "2026-10",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 320,
+      "notes": "2L*8H=16",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F259",
       "date": "2026-10-29",
       "year": 2026,
       "month": "2026-10",
@@ -4368,10 +4757,11 @@ window.dashboardData = {
       "amount": 16.59,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F256",
+      "id": "F260",
       "date": "2026-10-29",
       "year": 2026,
       "month": "2026-10",
@@ -4381,10 +4771,11 @@ window.dashboardData = {
       "amount": 12.3,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F257",
+      "id": "F261",
       "date": "2026-10-29",
       "year": 2026,
       "month": "2026-10",
@@ -4394,10 +4785,39 @@ window.dashboardData = {
       "amount": 10,
       "notes": "Eversource",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F258",
+      "id": "F262",
+      "date": "2026-10-31",
+      "year": 2026,
+      "month": "2026-10",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 320,
+      "notes": "2L*8H=16",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F263",
+      "date": "2026-11-04",
+      "year": 2026,
+      "month": "2026-11",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 320,
+      "notes": "2L*8H=16",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F264",
       "date": "2026-11-11",
       "year": 2026,
       "month": "2026-11",
@@ -4407,10 +4827,11 @@ window.dashboardData = {
       "amount": 12,
       "notes": "Non Owner occupied permit",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F259",
+      "id": "F265",
       "date": "2026-11-12",
       "year": 2026,
       "month": "2026-11",
@@ -4420,10 +4841,11 @@ window.dashboardData = {
       "amount": 16.52,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F260",
+      "id": "F266",
       "date": "2026-11-12",
       "year": 2026,
       "month": "2026-11",
@@ -4433,10 +4855,11 @@ window.dashboardData = {
       "amount": 263.7,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F261",
+      "id": "F267",
       "date": "2026-11-12",
       "year": 2026,
       "month": "2026-11",
@@ -4446,10 +4869,11 @@ window.dashboardData = {
       "amount": 178.77,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F262",
+      "id": "F268",
       "date": "2026-11-13",
       "year": 2026,
       "month": "2026-11",
@@ -4459,10 +4883,11 @@ window.dashboardData = {
       "amount": 184.57,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F263",
+      "id": "F269",
       "date": "2026-11-14",
       "year": 2026,
       "month": "2026-11",
@@ -4472,10 +4897,11 @@ window.dashboardData = {
       "amount": 561,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F264",
+      "id": "F270",
       "date": "2026-11-15",
       "year": 2026,
       "month": "2026-11",
@@ -4485,10 +4911,25 @@ window.dashboardData = {
       "amount": 5445,
       "notes": "Alves Insulation LLC",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F265",
+      "id": "F271",
+      "date": "2026-11-16",
+      "year": 2026,
+      "month": "2026-11",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 320,
+      "notes": "2L*8H=16",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F272",
       "date": "2026-11-16",
       "year": 2026,
       "month": "2026-11",
@@ -4498,10 +4939,11 @@ window.dashboardData = {
       "amount": 109.27,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F266",
+      "id": "F273",
       "date": "2026-11-18",
       "year": 2026,
       "month": "2026-11",
@@ -4511,10 +4953,39 @@ window.dashboardData = {
       "amount": 251.46,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F267",
+      "id": "F274",
+      "date": "2026-11-19",
+      "year": 2026,
+      "month": "2026-11",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 320,
+      "notes": "2L*8H=16",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F275",
+      "date": "2026-11-21",
+      "year": 2026,
+      "month": "2026-11",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 160,
+      "notes": "1L*8H=8",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F276",
       "date": "2026-11-22",
       "year": 2026,
       "month": "2026-11",
@@ -4524,10 +4995,11 @@ window.dashboardData = {
       "amount": 88,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F268",
+      "id": "F277",
       "date": "2026-11-23",
       "year": 2026,
       "month": "2026-11",
@@ -4537,10 +5009,11 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F269",
+      "id": "F278",
       "date": "2026-11-23",
       "year": 2026,
       "month": "2026-11",
@@ -4550,10 +5023,11 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F270",
+      "id": "F279",
       "date": "2026-11-23",
       "year": 2026,
       "month": "2026-11",
@@ -4563,10 +5037,11 @@ window.dashboardData = {
       "amount": 523.35,
       "notes": "",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F271",
+      "id": "F280",
       "date": "2026-11-23",
       "year": 2026,
       "month": "2026-11",
@@ -4576,10 +5051,11 @@ window.dashboardData = {
       "amount": 34.97,
       "notes": "Amazon-mirror",
       "reviewed": "",
+      "receiptMissing": false,
       "paid": ""
     },
     {
-      "id": "F272",
+      "id": "F281",
       "date": "2026-11-23",
       "year": 2026,
       "month": "2026-11",
@@ -4589,6 +5065,133 @@ window.dashboardData = {
       "amount": 47.98,
       "notes": "HomeDepot",
       "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F282",
+      "date": "2026-11-27",
+      "year": 2026,
+      "month": "2026-11",
+      "property": "7 Ash Lane",
+      "category": "Utilities",
+      "paidBy": "LLC Bank Account",
+      "amount": 45.23,
+      "notes": "Eversource",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F283",
+      "date": "2026-11-27",
+      "year": 2026,
+      "month": "2026-11",
+      "property": "38 Lakewood Dr",
+      "category": "Utilities",
+      "paidBy": "LLC Bank Account",
+      "amount": 10.36,
+      "notes": "Eversource",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F284",
+      "date": "2026-11-27",
+      "year": 2026,
+      "month": "2026-11",
+      "property": "14 Lakewood Dr",
+      "category": "Utilities",
+      "paidBy": "LLC Bank Account",
+      "amount": 10,
+      "notes": "Eversource",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F285",
+      "date": "2026-11-29",
+      "year": 2026,
+      "month": "2026-11",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 80,
+      "notes": "1L*4H=4",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F286",
+      "date": "2026-12-01",
+      "year": 2026,
+      "month": "2026-12",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 160,
+      "notes": "2L*4H=8",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F287",
+      "date": "2026-12-02",
+      "year": 2026,
+      "month": "2026-12",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 160,
+      "notes": "1L*8H=8",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F288",
+      "date": "2026-12-04",
+      "year": 2026,
+      "month": "2026-12",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 160,
+      "notes": "2L*4H=8",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
+    },
+    {
+      "id": "F289",
+      "date": "2026-12-09",
+      "year": 2026,
+      "month": "2026-12",
+      "property": "38 Lakewood Dr",
+      "category": "Permits",
+      "paidBy": "BG Contracting",
+      "amount": 350,
+      "notes": "Kobie-furnance",
+      "reviewed": "",
+      "receiptMissing": true,
+      "paid": ""
+    },
+    {
+      "id": "F290",
+      "date": "2026-12-09",
+      "year": 2026,
+      "month": "2026-12",
+      "property": "38 Lakewood Dr",
+      "category": "Permits",
+      "paidBy": "BG Contracting",
+      "amount": 350,
+      "notes": "Forest",
+      "reviewed": "",
+      "receiptMissing": true,
       "paid": ""
     }
   ],

@@ -88,7 +88,7 @@ function renderBg(rows, payments, totals) {
   const byProperty = sortedEntries(groupSum(bgRows, (row) => row.property));
   const categoryRows = byCategory.map(([name, value]) => '<tr><td>' + escapeHtml(name) + '</td><td class="amount-cell">' + exactCurrency.format(value) + '</td><td>' + (totals.berkCharges ? Math.round((value / totals.berkCharges) * 100) : 0) + '%</td></tr>').join("");
   $("bg-view").innerHTML = '<section class="vendor-layout">'
-    + '<div class="vendor-hero"><p class="eyebrow">BG Contracting</p><h3>' + currency.format(totals.berkBalance) + '</h3><p>Estimated remaining balance based on filtered Berkshire General Contracting charges minus payments released.</p><div class="vendor-math"><span>' + currency.format(totals.berkCharges) + ' Berkshire General Contracting charges</span><span>' + currency.format(totals.berkPayments) + ' paid</span></div></div>'
+    + '<div class="vendor-hero"><p class="eyebrow">BG Contracting</p><h3>' + currency.format(totals.berkBalance) + '</h3><p>Estimated remaining balance based on filtered Berkshire General Contracting charges minus payments released.</p><div class="vendor-math"><span>' + currency.format(totals.berkCharges) + ' Berkshire General Contracting charges</span><span>' + currency.format(totals.berkPayments) + ' paid</span></div><div class="vendor-math"><span>' + exactCurrency.format(sum(bgRows.filter(missingReceipt).map((row) => row.amount))) + ' Charges Missing Receipts</span></div></div>'
     + panel("Payments Released", "From vendor payments tab", '<div class="payment-list">' + payments.map((row) => '<div class="payment-row"><div><strong>' + escapeHtml(row.id) + '</strong><span>' + escapeHtml(row.date) + '</span></div><p>' + escapeHtml(row.notes || row.bankDescription) + '</p><strong>' + exactCurrency.format(row.amount) + '</strong></div>').join("") + '</div>')
     + '<section class="vendor-breakdown-grid">'
     + panel("Charges By Category", "Berkshire General Contracting category totals", '<div class="table-wrap compact-table"><table><thead><tr><th>Expense Category</th><th>Amount</th><th>Share</th></tr></thead><tbody>' + categoryRows + '<tr class="total-row"><td>Total</td><td class="amount-cell">' + exactCurrency.format(totals.berkCharges) + '</td><td>100%</td></tr></tbody></table></div>')
@@ -122,8 +122,23 @@ function renderContributions(rows, contributionsRows) {
     + panel("Contribution Transactions", "Rows from 1_Contributions", '<div class="table-wrap"><table><thead><tr><th>Date</th><th>Member</th><th>Property</th><th>Type</th><th>Amount</th><th>Notes</th></tr></thead><tbody>' + transactionRows + '</tbody></table></div>', "table-panel contribution-transactions");
 }
 
+function missingReceipt(row) {
+  return row.paidBy === bgContractingName && row.receiptMissing === true;
+}
+
+let receiptFilter = "All";
+
 function renderTransactions(rows) {
-  $("transactions-view").innerHTML = panel("Transactions", "Searchable expense detail", '<div class="table-wrap"><table><thead><tr><th>Date</th><th>ID</th><th>Property</th><th>Category</th><th>Paid By</th><th>Amount</th><th>Notes</th></tr></thead><tbody>' + rows.map((row) => '<tr><td>' + escapeHtml(row.date) + '</td><td>' + escapeHtml(row.id) + '</td><td>' + escapeHtml(row.property) + '</td><td>' + escapeHtml(row.category) + '</td><td><span class="source-badge ' + (row.paidBy === bgContractingName ? "berk" : "") + '">' + escapeHtml(row.paidBy) + '</span></td><td class="amount-cell">' + exactCurrency.format(row.amount) + '</td><td>' + escapeHtml(row.notes) + '</td></tr>').join("") + '</tbody></table></div>', "table-panel");
+  const filter = '<label>Receipt Status <select id="receipt-filter"><option>All</option><option>Missing Receipt</option></select></label>';
+  const visibleRows = receiptFilter === "Missing Receipt" ? rows.filter(missingReceipt) : rows;
+  $("transactions-view").innerHTML = panel("Transactions", "Searchable expense detail", filter + '<div class="table-wrap"><table><thead><tr><th>Date</th><th>ID</th><th>Property</th><th>Category</th><th>Paid By</th><th>Amount</th><th>Notes</th><th>Receipt Status</th></tr></thead><tbody>' + visibleRows.map((row) => '<tr><td>' + escapeHtml(row.date) + '</td><td>' + escapeHtml(row.id) + '</td><td>' + escapeHtml(row.property) + '</td><td>' + escapeHtml(row.category) + '</td><td><span class="source-badge ' + (row.paidBy === bgContractingName ? "berk" : "") + '">' + escapeHtml(row.paidBy) + '</span></td><td class="amount-cell">' + exactCurrency.format(row.amount) + '</td><td>' + escapeHtml(row.notes) + '</td><td>' + (missingReceipt(row) ? "Missing Receipt" : row.paidBy === bgContractingName ? "—" : "N/A") + '</td></tr>').join("") + '</tbody></table></div>', "table-panel");
+  const select = $("receipt-filter");
+  select.value = receiptFilter;
+  select.addEventListener("change", () => {
+    receiptFilter = select.value;
+    renderTransactions(rows);
+    $("receipt-filter").focus();
+  });
 }
 
 function render() {
