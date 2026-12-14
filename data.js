@@ -5193,6 +5193,20 @@ window.dashboardData = {
       "reviewed": "",
       "receiptMissing": true,
       "paid": ""
+    },
+    {
+      "id": "F291",
+      "date": "2026-12-13",
+      "year": 2026,
+      "month": "2026-12",
+      "property": "38 Lakewood Dr",
+      "category": "Contractor Labor",
+      "paidBy": "BG Contracting",
+      "amount": 2460,
+      "notes": "Labor rate Adjustment: Increase 5$ per hour, Total 492 labor hours charged since 6/1/2026",
+      "reviewed": "",
+      "receiptMissing": false,
+      "paid": ""
     }
   ],
   "vendorPayments": [
