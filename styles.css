@@ -173,6 +173,9 @@ h1 { margin-bottom: 28px; font-size: 1.45rem; line-height: 1.12; }
 .vendor-hero p { max-width: 46ch; color: #dbeafe; }
 .vendor-math { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .vendor-math span { padding: 9px 12px; border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 8px; background: rgba(255, 255, 255, 0.12); }
+.receipt-highlight { display: grid; gap: 4px; margin-top: 24px; padding: 14px 16px; border-radius: 8px; background: #fef3c7; color: #422006; }
+.receipt-highlight strong { font-size: 26px; line-height: 1.2; overflow-wrap: anywhere; }
+.receipt-highlight span { font-weight: 600; }
 .payment-list { display: grid; gap: 10px; }
 .payment-row {
   display: grid; grid-template-columns: minmax(92px, 0.6fr) minmax(0, 1fr) auto; gap: 12px;
